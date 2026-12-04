@@ -1,0 +1,25 @@
+PGDDS203_Project/
+│
+├── 📁 data/
+│   ├── raw/            ← ORIGINAL files — NEVER modify
+│   └── processed/      ← Cleaned, transformed datasets
+│
+├── 📁 notebooks/
+│   ├── 01_eda.ipynb
+│   ├── 02_preprocessing.ipynb
+│   └── 03_modelling.ipynb
+│
+├── 📁 src/             ← Reusable Python scripts
+│   ├── data_loader.py
+│   ├── preprocessing.py
+│   └── model.py
+│
+├── 📁 reports/
+│   ├── figures/        ← Saved plots
+│   └── final_report.pdf
+│
+├── 📁 models/          ← Saved .pkl model files
+│
+├── requirements.txt    ← pip freeze > requirements.txt
+├── .gitignore          ← Files NOT to track
+└── README.md           ← Project description + setup
